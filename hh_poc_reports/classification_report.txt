@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+      junior      0.707     0.836     0.766       280
+      middle      0.857     0.837     0.847      2272
+      senior      0.848     0.848     0.848      2008
+
+    accuracy                          0.842      4560
+   macro avg      0.804     0.840     0.820      4560
+weighted avg      0.844     0.842     0.842      4560
